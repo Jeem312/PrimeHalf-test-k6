@@ -1,0 +1,24 @@
+{
+  "name": "shadimate-k6-tests",
+  "version": "1.0.0",
+  "description": "k6 Performance Test Suite for ShadiMate API",
+  "type": "module",
+  "scripts": {
+    "seed":          "node scripts/seedTestData.js",
+    "smoke":         "k6 run tests/smoke.test.js",
+    "smoke:cloud":   "k6 cloud tests/smoke.test.js",
+    "load":          "k6 run tests/main.test.js",
+    "load:cloud":    "k6 cloud tests/main.test.js",
+    "stress":        "k6 run tests/stress.test.js",
+    "stress:cloud":  "k6 cloud tests/stress.test.js",
+    "spike":         "k6 run tests/spike.test.js",
+    "spike:cloud":   "k6 cloud tests/spike.test.js",
+    "ratelimit":     "k6 run tests/ratelimit.test.js",
+    "test:all":      "npm run smoke && npm run load && npm run stress"
+  },
+  "devDependencies": {
+    "mongoose":   "^8.0.0",
+    "bcryptjs":   "^2.4.3",
+    "dotenv":     "^16.0.0"
+  }
+}

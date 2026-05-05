@@ -1,0 +1,864 @@
+{
+    "root_group": {
+        "name": "",
+        "path": "",
+        "id": "d41d8cd98f00b204e9800998ecf8427e",
+        "groups": {
+            "01 — Auth": {
+                "path": "::01 — Auth",
+                "id": "0237c89b8b0c88cd8be92a52f7039a3f",
+                "groups": {},
+                "checks": {
+                        "[GET /auth/me] status 200": {
+                            "name": "[GET /auth/me] status 200",
+                            "path": "::01 — Auth::[GET /auth/me] status 200",
+                            "id": "7cf24fe7d2e70933d948f897ba1d4589",
+                            "passes": 175,
+                            "fails": 50
+                        },
+                        "[GET /auth/me] success true": {
+                            "name": "[GET /auth/me] success true",
+                            "path": "::01 — Auth::[GET /auth/me] success true",
+                            "id": "fd0745a6288a37990da38d270216a451",
+                            "passes": 175,
+                            "fails": 50
+                        },
+                        "[PATCH /auth (updateUser)] status 200": {
+                            "name": "[PATCH /auth (updateUser)] status 200",
+                            "path": "::01 — Auth::[PATCH /auth (updateUser)] status 200",
+                            "id": "86b5aad46d79d4afe806f9a3bc55555d",
+                            "passes": 191,
+                            "fails": 34
+                        },
+                        "[PATCH /auth (updateUser)] success true": {
+                            "name": "[PATCH /auth (updateUser)] success true",
+                            "path": "::01 — Auth::[PATCH /auth (updateUser)] success true",
+                            "id": "a555b98800e7e6f5067c730dd93e10a9",
+                            "passes": 191,
+                            "fails": 34
+                        }
+                    },
+                "name": "01 — Auth"
+            },
+            "02 — Profile": {
+                "groups": {},
+                "checks": {
+                        "[GET /profile (browse)] status 200": {
+                            "fails": 38,
+                            "name": "[GET /profile (browse)] status 200",
+                            "path": "::02 — Profile::[GET /profile (browse)] status 200",
+                            "id": "ca4bc2de90706b3e7cb63095879d49e7",
+                            "passes": 187
+                        },
+                        "[GET /profile (browse)] success true": {
+                            "passes": 187,
+                            "fails": 38,
+                            "name": "[GET /profile (browse)] success true",
+                            "path": "::02 — Profile::[GET /profile (browse)] success true",
+                            "id": "0eaf4fe5c2185f55b928a83945201571"
+                        },
+                        "[GET /profile (browse)] has meta": {
+                            "id": "68d6008720d752429e70a3626f187f2d",
+                            "passes": 0,
+                            "fails": 225,
+                            "name": "[GET /profile (browse)] has meta",
+                            "path": "::02 — Profile::[GET /profile (browse)] has meta"
+                        },
+                        "[GET /profile (browse)] has data": {
+                            "passes": 0,
+                            "fails": 225,
+                            "name": "[GET /profile (browse)] has data",
+                            "path": "::02 — Profile::[GET /profile (browse)] has data",
+                            "id": "5786d2dd75a3c243b18887f66dd3bb94"
+                        },
+                        "[GET /profile (search)] status 200": {
+                            "id": "72e4893b047e985eeeada32f031a2c20",
+                            "passes": 191,
+                            "fails": 34,
+                            "name": "[GET /profile (search)] status 200",
+                            "path": "::02 — Profile::[GET /profile (search)] status 200"
+                        },
+                        "[GET /profile (search)] success true": {
+                            "name": "[GET /profile (search)] success true",
+                            "path": "::02 — Profile::[GET /profile (search)] success true",
+                            "id": "f2f8dbaba8b9468b6467ae0286d3dbee",
+                            "passes": 191,
+                            "fails": 34
+                        },
+                        "[GET /profile (filtered)] status 200": {
+                            "fails": 36,
+                            "name": "[GET /profile (filtered)] status 200",
+                            "path": "::02 — Profile::[GET /profile (filtered)] status 200",
+                            "id": "3113643f4b3ff287358875c54abffc68",
+                            "passes": 189
+                        },
+                        "[GET /profile (filtered)] success true": {
+                            "name": "[GET /profile (filtered)] success true",
+                            "path": "::02 — Profile::[GET /profile (filtered)] success true",
+                            "id": "a8bf2bc9acda7db380d77de80a817327",
+                            "passes": 189,
+                            "fails": 36
+                        },
+                        "[GET /profile/my] status 200": {
+                            "fails": 39,
+                            "name": "[GET /profile/my] status 200",
+                            "path": "::02 — Profile::[GET /profile/my] status 200",
+                            "id": "3c33070658ad3c3e9492d925e972aa0c",
+                            "passes": 186
+                        },
+                        "[GET /profile/my] success true": {
+                            "path": "::02 — Profile::[GET /profile/my] success true",
+                            "id": "aab5cb60432256df19d75903be0192fe",
+                            "passes": 186,
+                            "fails": 39,
+                            "name": "[GET /profile/my] success true"
+                        },
+                        "[PATCH /profile] status 200": {
+                            "name": "[PATCH /profile] status 200",
+                            "path": "::02 — Profile::[PATCH /profile] status 200",
+                            "id": "6ddef94194dcbd0a3d30d1dc5dc9967f",
+                            "passes": 187,
+                            "fails": 38
+                        },
+                        "[PATCH /profile] success true": {
+                            "name": "[PATCH /profile] success true",
+                            "path": "::02 — Profile::[PATCH /profile] success true",
+                            "id": "18c85452185fb2de748334e25a2cf401",
+                            "passes": 187,
+                            "fails": 38
+                        }
+                    },
+                "name": "02 — Profile",
+                "path": "::02 — Profile",
+                "id": "84082728346b44b0d5fce034094c42a8"
+            },
+            "03 — Chat": {
+                "path": "::03 — Chat",
+                "id": "2609a12580d512b2c4e65c849db65419",
+                "groups": {},
+                "checks": {
+                        "[GET /chat/conversations] status 200": {
+                            "name": "[GET /chat/conversations] status 200",
+                            "path": "::03 — Chat::[GET /chat/conversations] status 200",
+                            "id": "8cd254aee43937c31ccbe5066b26edaf",
+                            "passes": 189,
+                            "fails": 36
+                        },
+                        "[GET /chat/conversations] success true": {
+                            "name": "[GET /chat/conversations] success true",
+                            "path": "::03 — Chat::[GET /chat/conversations] success true",
+                            "id": "a6a72db309d84e28b5387f3d0e5411a1",
+                            "passes": 189,
+                            "fails": 36
+                        },
+                        "[chat] data is array": {
+                            "name": "[chat] data is array",
+                            "path": "::03 — Chat::[chat] data is array",
+                            "id": "2e62e90c9a619904a7b006ee17fd70f3",
+                            "passes": 189,
+                            "fails": 36
+                        }
+                    },
+                "name": "03 — Chat"
+            },
+            "04 — Likes": {
+                "path": "::04 — Likes",
+                "id": "cff374aac06b6b4deeb8f178b264c726",
+                "groups": {},
+                "checks": {
+                        "[GET /likes/count/:userId] status 200": {
+                            "name": "[GET /likes/count/:userId] status 200",
+                            "path": "::04 — Likes::[GET /likes/count/:userId] status 200",
+                            "id": "c64f5932128af35abb57f3bcfb70f00d",
+                            "passes": 179,
+                            "fails": 46
+                        },
+                        "[GET /likes/count/:userId] success true": {
+                            "id": "9a71f465d51cfe83ce64e30724f43f28",
+                            "passes": 179,
+                            "fails": 46,
+                            "name": "[GET /likes/count/:userId] success true",
+                            "path": "::04 — Likes::[GET /likes/count/:userId] success true"
+                        },
+                        "[GET /likes/my-likes] status 200": {
+                            "name": "[GET /likes/my-likes] status 200",
+                            "path": "::04 — Likes::[GET /likes/my-likes] status 200",
+                            "id": "046b367eff7eef0cda49baa238a618a3",
+                            "passes": 180,
+                            "fails": 45
+                        },
+                        "[GET /likes/my-likes] success true": {
+                            "name": "[GET /likes/my-likes] success true",
+                            "path": "::04 — Likes::[GET /likes/my-likes] success true",
+                            "id": "e73a070b3857ade6efdc59843e935d49",
+                            "passes": 180,
+                            "fails": 45
+                        }
+                    },
+                "name": "04 — Likes"
+            },
+            "05 — Notifications": {
+                "name": "05 — Notifications",
+                "path": "::05 — Notifications",
+                "id": "daee61c1f59b3d247c884bc47019b4a9",
+                "groups": {},
+                "checks": {
+                        "[GET /notifications] status 200": {
+                            "id": "4b894ca6f5730facf440df49b0a8a902",
+                            "passes": 171,
+                            "fails": 54,
+                            "name": "[GET /notifications] status 200",
+                            "path": "::05 — Notifications::[GET /notifications] status 200"
+                        },
+                        "[GET /notifications] success true": {
+                            "name": "[GET /notifications] success true",
+                            "path": "::05 — Notifications::[GET /notifications] success true",
+                            "id": "ebd2ef8a47ce01abe70e3439fc1ddc1b",
+                            "passes": 171,
+                            "fails": 54
+                        },
+                        "[GET /notifications/unread-count] status 200": {
+                            "id": "e613e236b9ed12847b50b6c68f9596cc",
+                            "passes": 171,
+                            "fails": 54,
+                            "name": "[GET /notifications/unread-count] status 200",
+                            "path": "::05 — Notifications::[GET /notifications/unread-count] status 200"
+                        },
+                        "[GET /notifications/unread-count] success true": {
+                            "name": "[GET /notifications/unread-count] success true",
+                            "path": "::05 — Notifications::[GET /notifications/unread-count] success true",
+                            "id": "13ff27898eb50d7f7ef6c492dfde86d3",
+                            "passes": 171,
+                            "fails": 54
+                        },
+                        "[PATCH /notifications/mark-all-read] status 200": {
+                            "path": "::05 — Notifications::[PATCH /notifications/mark-all-read] status 200",
+                            "id": "d8e8fdecb44e3089fa2bdd2da6ad7661",
+                            "passes": 169,
+                            "fails": 56,
+                            "name": "[PATCH /notifications/mark-all-read] status 200"
+                        },
+                        "[PATCH /notifications/mark-all-read] success true": {
+                            "name": "[PATCH /notifications/mark-all-read] success true",
+                            "path": "::05 — Notifications::[PATCH /notifications/mark-all-read] success true",
+                            "id": "a5fcb825274417a0ecb52f3119f47ec2",
+                            "passes": 169,
+                            "fails": 56
+                        },
+                        "[DELETE /notifications/:id] status 200": {
+                            "path": "::05 — Notifications::[DELETE /notifications/:id] status 200",
+                            "id": "1703822febf8c04f6167baa5fc8281f3",
+                            "passes": 35,
+                            "fails": 20,
+                            "name": "[DELETE /notifications/:id] status 200"
+                        },
+                        "[DELETE /notifications/:id] success true": {
+                            "name": "[DELETE /notifications/:id] success true",
+                            "path": "::05 — Notifications::[DELETE /notifications/:id] success true",
+                            "id": "24c21aea2373e15cf21a5f2386ed8edb",
+                            "passes": 35,
+                            "fails": 20
+                        }
+                    }
+            },
+            "06 — Subscriptions": {
+                "checks": {
+                    "[GET /subscriptions/plans] status 200": {
+                        "passes": 171,
+                        "fails": 54,
+                        "name": "[GET /subscriptions/plans] status 200",
+                        "path": "::06 — Subscriptions::[GET /subscriptions/plans] status 200",
+                        "id": "3a942db696aab00420ad423029ce5085"
+                    },
+                    "[GET /subscriptions/plans] success true": {
+                        "path": "::06 — Subscriptions::[GET /subscriptions/plans] success true",
+                        "id": "34bfcbb7a822e88d3b9ab135e2e5b3bc",
+                        "passes": 171,
+                        "fails": 54,
+                        "name": "[GET /subscriptions/plans] success true"
+                    },
+                    "[GET /subscriptions/currency] status 200": {
+                        "name": "[GET /subscriptions/currency] status 200",
+                        "path": "::06 — Subscriptions::[GET /subscriptions/currency] status 200",
+                        "id": "fa769dafda091fc3039e32e3735eaaa4",
+                        "passes": 168,
+                        "fails": 57
+                    },
+                    "[GET /subscriptions/currency] success true": {
+                        "id": "0dd90df0189baa062832ebcd5bc50ffc",
+                        "passes": 168,
+                        "fails": 57,
+                        "name": "[GET /subscriptions/currency] success true",
+                        "path": "::06 — Subscriptions::[GET /subscriptions/currency] success true"
+                    },
+                    "[GET /subscriptions/my] status 200": {
+                        "name": "[GET /subscriptions/my] status 200",
+                        "path": "::06 — Subscriptions::[GET /subscriptions/my] status 200",
+                        "id": "5fdadbd3c28aa5f00ad67ea21c47a05d",
+                        "passes": 170,
+                        "fails": 55
+                    },
+                    "[GET /subscriptions/my] success true": {
+                        "passes": 170,
+                        "fails": 55,
+                        "name": "[GET /subscriptions/my] success true",
+                        "path": "::06 — Subscriptions::[GET /subscriptions/my] success true",
+                        "id": "9384411b749c07c8d6353124244a9a4e"
+                    },
+                    "[GET /subscriptions/history] status 200": {
+                        "fails": 60,
+                        "name": "[GET /subscriptions/history] status 200",
+                        "path": "::06 — Subscriptions::[GET /subscriptions/history] status 200",
+                        "id": "20be5d8c416abe15520ab9039c95fe56",
+                        "passes": 165
+                    },
+                    "[GET /subscriptions/history] success true": {
+                        "name": "[GET /subscriptions/history] success true",
+                        "path": "::06 — Subscriptions::[GET /subscriptions/history] success true",
+                        "id": "89ceee10159d00191195fb69ca20a7fc",
+                        "passes": 165,
+                        "fails": 60
+                    }
+                },
+                "name": "06 — Subscriptions",
+                "path": "::06 — Subscriptions",
+                "id": "065efb0b1dadec8a1664c9b36d483019",
+                "groups": {}
+            },
+            "07 — Album": {
+                "id": "485c3774bca741d3a578b13a54ef43ec",
+                "groups": {},
+                "checks": {
+                        "[GET /album (my)] status 200": {
+                            "name": "[GET /album (my)] status 200",
+                            "path": "::07 — Album::[GET /album (my)] status 200",
+                            "id": "25d2c5ed67a7912fe312ffd019df1558",
+                            "passes": 170,
+                            "fails": 55
+                        },
+                        "[GET /album (my)] success true": {
+                            "name": "[GET /album (my)] success true",
+                            "path": "::07 — Album::[GET /album (my)] success true",
+                            "id": "cf22d02bce7781693833d917eade7293",
+                            "passes": 170,
+                            "fails": 55
+                        },
+                        "[GET /album/:userId] status 200": {
+                            "name": "[GET /album/:userId] status 200",
+                            "path": "::07 — Album::[GET /album/:userId] status 200",
+                            "id": "e6f70df239d50812321b81487431ef9a",
+                            "passes": 170,
+                            "fails": 55
+                        },
+                        "[GET /album/:userId] success true": {
+                            "name": "[GET /album/:userId] success true",
+                            "path": "::07 — Album::[GET /album/:userId] success true",
+                            "id": "1100eb319e874610bf71d61ff56b81ba",
+                            "passes": 170,
+                            "fails": 55
+                        },
+                        "[POST /album/add] status 200": {
+                            "path": "::07 — Album::[POST /album/add] status 200",
+                            "id": "85aa2bca9bf479f39a6d433b9be15a4d",
+                            "passes": 165,
+                            "fails": 60,
+                            "name": "[POST /album/add] status 200"
+                        },
+                        "[POST /album/add] success true": {
+                            "name": "[POST /album/add] success true",
+                            "path": "::07 — Album::[POST /album/add] success true",
+                            "id": "a39f60a07dd9b16b1c8b31590cfb2bee",
+                            "passes": 165,
+                            "fails": 60
+                        },
+                        "[PATCH /album/:photoId] status 200": {
+                            "name": "[PATCH /album/:photoId] status 200",
+                            "path": "::07 — Album::[PATCH /album/:photoId] status 200",
+                            "id": "47d0bdc476e35dea0eb8bb33b744d36f",
+                            "passes": 137,
+                            "fails": 28
+                        },
+                        "[PATCH /album/:photoId] success true": {
+                            "name": "[PATCH /album/:photoId] success true",
+                            "path": "::07 — Album::[PATCH /album/:photoId] success true",
+                            "id": "2d7403459eaf18b01c10c9432cb66c0d",
+                            "passes": 137,
+                            "fails": 28
+                        },
+                        "[DELETE /album/delete/:photoId] status 200": {
+                            "name": "[DELETE /album/delete/:photoId] status 200",
+                            "path": "::07 — Album::[DELETE /album/delete/:photoId] status 200",
+                            "id": "43e0055c34e8c00970c95c0936747cad",
+                            "passes": 124,
+                            "fails": 41
+                        },
+                        "[DELETE /album/delete/:photoId] success true": {
+                            "name": "[DELETE /album/delete/:photoId] success true",
+                            "path": "::07 — Album::[DELETE /album/delete/:photoId] success true",
+                            "id": "b80c3adb44d5faaf1ce2d3d48c71f999",
+                            "passes": 124,
+                            "fails": 41
+                        }
+                    },
+                "name": "07 — Album",
+                "path": "::07 — Album"
+            },
+            "08 — Geo (public)": {
+                "id": "468f0a963cec1d9545f8fc564e402dac",
+                "groups": {},
+                "checks": {
+                        "[geo] divisions 200": {
+                            "fails": 63,
+                            "name": "[geo] divisions 200",
+                            "path": "::08 — Geo (public)::[geo] divisions 200",
+                            "id": "981ac960e492e5cf25762b1a347b9b19",
+                            "passes": 162
+                        },
+                        "[geo] divisions array": {
+                            "fails": 63,
+                            "name": "[geo] divisions array",
+                            "path": "::08 — Geo (public)::[geo] divisions array",
+                            "id": "8aa770a32f6d433cd1b4f2c4bede828f",
+                            "passes": 162
+                        },
+                        "[geo] districts 200": {
+                            "id": "d1817c810e40bce633359b420300c992",
+                            "passes": 160,
+                            "fails": 65,
+                            "name": "[geo] districts 200",
+                            "path": "::08 — Geo (public)::[geo] districts 200"
+                        },
+                        "[geo] thanas 200": {
+                            "name": "[geo] thanas 200",
+                            "path": "::08 — Geo (public)::[geo] thanas 200",
+                            "id": "61796bc81876b2c022cf01fb45dabb09",
+                            "passes": 155,
+                            "fails": 70
+                        },
+                        "[geo] universities 200": {
+                            "name": "[geo] universities 200",
+                            "path": "::08 — Geo (public)::[geo] universities 200",
+                            "id": "92e75d3d209528a784366d992731ef22",
+                            "passes": 152,
+                            "fails": 73
+                        },
+                        "[geo] uni search 200": {
+                            "name": "[geo] uni search 200",
+                            "path": "::08 — Geo (public)::[geo] uni search 200",
+                            "id": "30189981515db31372560987cd1d34e9",
+                            "passes": 150,
+                            "fails": 75
+                        }
+                    },
+                "name": "08 — Geo (public)",
+                "path": "::08 — Geo (public)"
+            },
+            "09 — Block & Ignore": {
+                "path": "::09 — Block & Ignore",
+                "id": "123dbe45004783a36d806e926ca22149",
+                "groups": {},
+                "checks": {
+                        "[GET /block/status/:userId] status 200": {
+                            "id": "1f20e7f02b64df67a51f2184369fdce5",
+                            "passes": 138,
+                            "fails": 87,
+                            "name": "[GET /block/status/:userId] status 200",
+                            "path": "::09 — Block & Ignore::[GET /block/status/:userId] status 200"
+                        },
+                        "[GET /block/status/:userId] success true": {
+                            "id": "8b8cc1adc73c85c768066cfec7fc20d9",
+                            "passes": 138,
+                            "fails": 87,
+                            "name": "[GET /block/status/:userId] success true",
+                            "path": "::09 — Block & Ignore::[GET /block/status/:userId] success true"
+                        },
+                        "[GET /block (list)] status 200": {
+                            "name": "[GET /block (list)] status 200",
+                            "path": "::09 — Block & Ignore::[GET /block (list)] status 200",
+                            "id": "a2f73e39293370686840f26675d43e8c",
+                            "passes": 128,
+                            "fails": 97
+                        },
+                        "[GET /block (list)] success true": {
+                            "fails": 97,
+                            "name": "[GET /block (list)] success true",
+                            "path": "::09 — Block & Ignore::[GET /block (list)] success true",
+                            "id": "d0755fdfaa380a5cb81adb53bef124a4",
+                            "passes": 128
+                        },
+                        "[GET /ignore/status/:userId] status 200": {
+                            "id": "e77d6e49f6b62f3bc554d0a5f39009d4",
+                            "passes": 124,
+                            "fails": 101,
+                            "name": "[GET /ignore/status/:userId] status 200",
+                            "path": "::09 — Block & Ignore::[GET /ignore/status/:userId] status 200"
+                        },
+                        "[GET /ignore/status/:userId] success true": {
+                            "fails": 101,
+                            "name": "[GET /ignore/status/:userId] success true",
+                            "path": "::09 — Block & Ignore::[GET /ignore/status/:userId] success true",
+                            "id": "5267f8998f5ec52ac49ed0ffdec64aa6",
+                            "passes": 124
+                        },
+                        "[GET /ignore (list)] status 200": {
+                            "name": "[GET /ignore (list)] status 200",
+                            "path": "::09 — Block & Ignore::[GET /ignore (list)] status 200",
+                            "id": "0b4d0b064f3ddb3a44bb67808d589cc2",
+                            "passes": 118,
+                            "fails": 107
+                        },
+                        "[GET /ignore (list)] success true": {
+                            "name": "[GET /ignore (list)] success true",
+                            "path": "::09 — Block & Ignore::[GET /ignore (list)] success true",
+                            "id": "47f169a2e15406d95b4f1e8ad15bfcfa",
+                            "passes": 118,
+                            "fails": 107
+                        },
+                        "[GET /ignore/conversations] status 200": {
+                            "fails": 117,
+                            "name": "[GET /ignore/conversations] status 200",
+                            "path": "::09 — Block & Ignore::[GET /ignore/conversations] status 200",
+                            "id": "355790a739f95280a91dc2e5f0acf0e6",
+                            "passes": 108
+                        },
+                        "[GET /ignore/conversations] success true": {
+                            "id": "5aded879bd197042196bea553db02fb7",
+                            "passes": 108,
+                            "fails": 117,
+                            "name": "[GET /ignore/conversations] success true",
+                            "path": "::09 — Block & Ignore::[GET /ignore/conversations] success true"
+                        }
+                    },
+                "name": "09 — Block & Ignore"
+            },
+            "10 — Report": {
+                "checks": {
+                    "[GET /report/my] status 200": {
+                        "path": "::10 — Report::[GET /report/my] status 200",
+                        "id": "48ee5877b663822625f4a05f0b959b48",
+                        "passes": 107,
+                        "fails": 118,
+                        "name": "[GET /report/my] status 200"
+                    },
+                    "[GET /report/my] success true": {
+                        "name": "[GET /report/my] success true",
+                        "path": "::10 — Report::[GET /report/my] success true",
+                        "id": "ca7e440400f0e310bd07a5e3e906beda",
+                        "passes": 107,
+                        "fails": 118
+                    }
+                },
+                "name": "10 — Report",
+                "path": "::10 — Report",
+                "id": "0024cf33dae4b660ec8cbae99e2083c7",
+                "groups": {}
+            },
+            "11 — Dream Partner": {
+                "name": "11 — Dream Partner",
+                "path": "::11 — Dream Partner",
+                "id": "0afe8e9d401fd9341872fcde4e6f02c3",
+                "groups": {},
+                "checks": {
+                        "[POST /dream-partner] status 200": {
+                            "path": "::11 — Dream Partner::[POST /dream-partner] status 200",
+                            "id": "d9ae8d20c36a4149b48351b5b8a27273",
+                            "passes": 111,
+                            "fails": 114,
+                            "name": "[POST /dream-partner] status 200"
+                        },
+                        "[POST /dream-partner] success true": {
+                            "name": "[POST /dream-partner] success true",
+                            "path": "::11 — Dream Partner::[POST /dream-partner] success true",
+                            "id": "5d9f7a7d9b63e81f29f6ad803b85d9e5",
+                            "passes": 111,
+                            "fails": 114
+                        },
+                        "[GET /dream-partner] status 200": {
+                            "name": "[GET /dream-partner] status 200",
+                            "path": "::11 — Dream Partner::[GET /dream-partner] status 200",
+                            "id": "0c371292656f11dec61c19e99056ac88",
+                            "passes": 101,
+                            "fails": 124
+                        },
+                        "[GET /dream-partner] success true": {
+                            "id": "62feacc8d96dca0d8781a60bb17a5ba6",
+                            "passes": 101,
+                            "fails": 124,
+                            "name": "[GET /dream-partner] success true",
+                            "path": "::11 — Dream Partner::[GET /dream-partner] success true"
+                        }
+                    }
+            },
+            "12 — Personality": {
+                "name": "12 — Personality",
+                "path": "::12 — Personality",
+                "id": "d5d744573882680d88d3a68562756109",
+                "groups": {},
+                "checks": {
+                        "[personality] questions 200": {
+                            "path": "::12 — Personality::[personality] questions 200",
+                            "id": "490595f1242c274467728da7b5629cae",
+                            "passes": 82,
+                            "fails": 142,
+                            "name": "[personality] questions 200"
+                        },
+                        "[personality] has questions": {
+                            "name": "[personality] has questions",
+                            "path": "::12 — Personality::[personality] has questions",
+                            "id": "3d258da8189be039e0ebd4cef0f0b8b3",
+                            "passes": 82,
+                            "fails": 142
+                        },
+                        "[personality] submit 200": {
+                            "name": "[personality] submit 200",
+                            "path": "::12 — Personality::[personality] submit 200",
+                            "id": "b15482e3d701b93df67b57f070fbf372",
+                            "passes": 66,
+                            "fails": 16
+                        },
+                        "[personality] has result": {
+                            "fails": 16,
+                            "name": "[personality] has result",
+                            "path": "::12 — Personality::[personality] has result",
+                            "id": "15770bbf6cc1eac7b98479fd13b27842",
+                            "passes": 66
+                        }
+                    }
+            }
+        },
+        "checks": {
+            "[login] status is 200": {
+                "name": "[login] status is 200",
+                "path": "::[login] status is 200",
+                "id": "f97d0e7d005e8f35c6b0fc3bc3dd6f46",
+                "passes": 225,
+                "fails": 3626
+            },
+            "[login] has accessToken": {
+                "name": "[login] has accessToken",
+                "path": "::[login] has accessToken",
+                "id": "2da8f5e527cf9c2a36d09bc5270d72fa",
+                "passes": 225,
+                "fails": 3626
+            }
+        }
+    },
+    "metrics": {
+        "http_req_duration{scenario:register}": {
+            "p(95)": 0,
+            "avg": 0,
+            "min": 0,
+            "med": 0,
+            "max": 0,
+            "p(90)": 0,
+            "thresholds": {
+                "p(95)<1500": false
+            }
+        },
+        "http_req_duration{scenario:login}": {
+            "avg": 505.97811290573924,
+            "min": 264.2257,
+            "med": 280.3405,
+            "max": 10002.6965,
+            "p(90)": 307.455,
+            "p(95)": 1083.79575,
+            "thresholds": {
+                "p(95)<1500": false
+            }
+        },
+        "http_req_receiving": {
+            "avg": 0.406348216923401,
+            "min": 0,
+            "med": 0,
+            "max": 474.1052,
+            "p(90)": 0.8860599999999998,
+            "p(95)": 1.5070799999999995
+        },
+        "data_received": {
+            "count": 17451952,
+            "rate": 32194.94101469622
+        },
+        "vus": {
+            "value": 1,
+            "min": 1,
+            "max": 50
+        },
+        "http_req_duration{expected_response:true}": {
+            "p(95)": 1931.0464199999954,
+            "avg": 1138.0137176108542,
+            "min": 475.4687,
+            "med": 1102.7037,
+            "max": 9501.5739,
+            "p(90)": 1568.5987
+        },
+        "errors{type:chat}": {
+            "count": 0,
+            "rate": 0,
+            "thresholds": {
+                "count<10": false
+            }
+        },
+        "errors": {
+            "count": 5643,
+            "rate": 10.4100705838482
+        },
+        "http_req_duration{scenario:conversations}": {
+            "min": 271.1553,
+            "med": 928.094,
+            "max": 4075,
+            "p(90)": 988.94314,
+            "p(95)": 1307.6978799999972,
+            "avg": 889.9773995555558,
+            "thresholds": {
+                "p(95)<1000": true
+            }
+        },
+        "http_req_connecting": {
+            "max": 33.7552,
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0.03977531828093129,
+            "min": 0,
+            "med": 0
+        },
+        "vus_max": {
+            "value": 50,
+            "min": 50,
+            "max": 50
+        },
+        "iterations": {
+            "count": 3849,
+            "rate": 7.100542561976204
+        },
+        "http_req_blocked": {
+            "max": 179.8404,
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0.38821655764225943,
+            "min": 0,
+            "med": 0
+        },
+        "http_req_failed": {
+            "fails": 7149,
+            "passes": 7068,
+            "thresholds": {
+                "rate<0.02": true
+            },
+            "value": 0.4971512977421397
+        },
+        "errors{type:auth}": {
+            "count": 0,
+            "rate": 0,
+            "thresholds": {
+                "count<5": false
+            }
+        },
+        "iteration_duration": {
+            "p(95)": 58177.10629999996,
+            "avg": 4436.857038217722,
+            "min": 265.3378,
+            "med": 281.5226,
+            "max": 88336.0772,
+            "p(90)": 315.82164000000006
+        },
+        "http_req_duration": {
+            "avg": 760.8781887317972,
+            "min": 260.1921,
+            "med": 489.1383,
+            "max": 10002.6965,
+            "p(90)": 1359.91988,
+            "p(95)": 1581.12038,
+            "thresholds": {
+                "p(90)<1500": false,
+                "p(95)<2000": false,
+                "p(99)<4000": false,
+                "p(50)<500": false
+            }
+        },
+        "checks": {
+            "passes": 11426,
+            "fails": 12283,
+            "value": 0.48192669450419673
+        },
+        "http_req_duration{scenario:chatHistory}": {
+            "max": 4997.9357,
+            "p(90)": 1309.9496600000002,
+            "p(95)": 1535.5427199999992,
+            "avg": 1084.6964600000013,
+            "min": 269.8792,
+            "med": 1160.55705,
+            "thresholds": {
+                "p(95)<1500": true
+            }
+        },
+        "http_req_duration{scenario:getProfiles}": {
+            "avg": 1005.1344109629628,
+            "min": 264.7079,
+            "med": 945.6252,
+            "max": 5276.0225,
+            "p(90)": 1442.5541200000002,
+            "p(95)": 1631.9096499999998,
+            "thresholds": {
+                "p(95)<2000": false
+            }
+        },
+        "data_sent": {
+            "count": 1573349,
+            "rate": 2902.4763677169913
+        },
+        "http_reqs": {
+            "rate": 26.2271794241662,
+            "count": 14217
+        },
+        "errors{type:profile}": {
+            "count": 0,
+            "rate": 0,
+            "thresholds": {
+                "count<10": false
+            }
+        },
+        "http_req_sending": {
+            "p(90)": 0.61034,
+            "p(95)": 0.7002,
+            "avg": 0.2452467257508616,
+            "min": 0,
+            "med": 0,
+            "max": 32.7567
+        },
+        "http_req_waiting": {
+            "avg": 760.2265937891277,
+            "min": 260.1921,
+            "med": 488.6057,
+            "max": 10002.6965,
+            "p(90)": 1359.39592,
+            "p(95)": 1579.7808799999996
+        },
+        "http_req_tls_handshaking": {
+            "med": 0,
+            "max": 114.3917,
+            "p(90)": 0,
+            "p(95)": 0,
+            "avg": 0.3430700288387142,
+            "min": 0
+        },
+        "group_duration": {
+            "p(95)": 10388.490989999998,
+            "avg": 4563.368190329755,
+            "min": 765.2457,
+            "med": 3944.2719,
+            "max": 15772.4273,
+            "p(90)": 8557.10446
+        },
+        "http_req_duration{scenario:getMyProfile}": {
+            "avg": 1122.054731555556,
+            "min": 265.3391,
+            "med": 1152.7839,
+            "max": 3006.5975,
+            "p(90)": 1409.21436,
+            "p(95)": 2367.5307399999992,
+            "thresholds": {
+                "p(95)<800": true
+            }
+        }
+    }
+}
